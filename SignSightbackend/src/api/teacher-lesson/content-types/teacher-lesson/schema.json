@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "teacher_lessons",
+  "info": {
+    "singularName": "teacher-lesson",
+    "pluralName": "teacher-lessons",
+    "displayName": "Teacher Lesson"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "level": {
+      "type": "string",
+      "default": "مبتدئ"
+    },
+    "category": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string",
+      "default": "عام"
+    },
+    "videoUrl": {
+      "type": "text"
+    },
+    "attachmentUrl": {
+      "type": "text"
+    },
+    "attachmentName": {
+      "type": "string"
+    },
+    "scheduledAt": {
+      "type": "datetime"
+    },
+    "teacher": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["draft", "published"],
+      "default": "published"
+    }
+  }
+}

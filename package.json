@@ -1,0 +1,20 @@
+{
+  "name": "signsight",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n frontend,strapi,fastapi -c blue,green,yellow \"npm run dev --prefix SignSightfront-main\" \"npm run develop --prefix SignSightbackend\" \"npm run dev:fastapi\"",
+    "dev:frontend": "npm run dev --prefix SignSightfront-main",
+    "dev:strapi": "npm run develop --prefix SignSightbackend",
+    "dev:fastapi": "wait-on http://localhost:1337 && py -3 SignSightbackend/main.py",
+    "tunnel": "node scripts/public-tunnel.mjs",
+    "tunnel:off": "node scripts/public-tunnel.mjs --off",
+    "setup:ai": "py -3 -m pip install -r ai/requirements.txt",
+    "lint": "npm run lint --prefix SignSightfront-main",
+    "lint:frontend": "npm run lint --prefix SignSightfront-main",
+    "build:frontend": "npm run build --prefix SignSightfront-main"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "wait-on": "^8.0.3"
+  }
+}

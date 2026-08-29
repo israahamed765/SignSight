@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "live_classes",
+  "info": {
+    "singularName": "live-class",
+    "pluralName": "live-classes",
+    "displayName": "Live Class"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "scheduledAt": {
+      "type": "datetime",
+      "required": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["scheduled", "live", "ended"],
+      "default": "scheduled"
+    },
+    "roomCode": {
+      "type": "string"
+    },
+    "recordingUrl": {
+      "type": "text"
+    },
+    "maxStudents": {
+      "type": "integer",
+      "default": 30
+    },
+    "teacher": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "teacherLesson": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::teacher-lesson.teacher-lesson"
+    }
+  }
+}

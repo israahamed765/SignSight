@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "class_chat_messages",
+  "info": {
+    "singularName": "class-chat-message",
+    "pluralName": "class-chat-messages",
+    "displayName": "Class Chat Message"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "teacher": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "sender": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "body": {
+      "type": "text"
+    },
+    "mediaUrl": {
+      "type": "text"
+    },
+    "mediaType": {
+      "type": "enumeration",
+      "enum": ["text", "image", "video"],
+      "default": "text"
+    },
+    "deleted": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

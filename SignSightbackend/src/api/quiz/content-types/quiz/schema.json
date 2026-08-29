@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "quizzes",
+  "info": {
+    "singularName": "quiz",
+    "pluralName": "quizzes",
+    "displayName": "Quiz"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "question": {
+      "type": "string"
+    },
+    "question_order": {
+      "type": "integer"
+    },
+    "correctAnswerIndex": {
+      "type": "integer"
+    },
+    "image_options": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "العائلة والأصدقاء",
+        "الوقت والطقس",
+        "المهن والعمل",
+        "الصحة والطب",
+        "الرياضة والنشاط",
+        "الكلمات الشائعة",
+        "الحروف الأبجدية",
+        "الأرقام والعد",
+        "التسوق",
+        "الأطعمة والمشروبات",
+        "المشاعر والأحاسيس",
+        "السفر والسياحة",
+        "الألوان"
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "kind": "collectionType",
+  "collectionName": "assignment_submissions",
+  "info": {
+    "singularName": "assignment-submission",
+    "pluralName": "assignment-submissions",
+    "displayName": "Assignment Submission"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "assignment": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::assignment.assignment"
+    },
+    "student": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "textAnswer": {
+      "type": "text"
+    },
+    "videoUrl": {
+      "type": "text"
+    },
+    "attachmentUrl": {
+      "type": "text"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["submitted", "graded"],
+      "default": "submitted"
+    },
+    "score": {
+      "type": "decimal"
+    },
+    "teacherFeedback": {
+      "type": "text"
+    },
+    "feedbackMediaUrl": {
+      "type": "text"
+    },
+    "submittedAt": {
+      "type": "datetime"
+    },
+    "gradedAt": {
+      "type": "datetime"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "collectionType",
+  "collectionName": "teacher_invites",
+  "info": {
+    "singularName": "teacher-invite",
+    "pluralName": "teacher-invites",
+    "displayName": "Teacher Invite"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "code": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "label": {
+      "type": "string"
+    },
+    "used": {
+      "type": "boolean",
+      "default": false
+    },
+    "usedAt": {
+      "type": "datetime"
+    },
+    "usedBy": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    }
+  }
+}

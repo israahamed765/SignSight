@@ -1,0 +1,374 @@
+===== SLIDE 1 =====
+TEXT:
+---
+Sign Sight
+---
+Real-Time Arabic Sign Language Translation & Digital Learning Platform
+---
+Prepared by
+---
+Rania Akram Abu Odeh
+---
+Israa Nael Hamad
+---
+Ahed Jihad Al Shaer
+---
+Khetam Akram Al Masri
+---
+Jamil Ibrahim Al Masri
+---
+Karim Hamada Al Bayari
+---
+Supervision
+---
+Dr. Sameh Abu Hasira
+---
+2021-2026
+
+===== SLIDE 2 =====
+TEXT:
+---
+What is Sign Sight:
+---
+Sign Sight is a web-based platform designed to help deaf and hard-of-hearing individuals communicate by analyzing Arabic Sign Language through a camera and converting recognized signs into understandable text and speech.
+---
+The platform also provides an integrated Digital Learning Platform to support sign language education and facilitate the learning process for both students and teachers.
+
+===== SLIDE 3 =====
+TEXT:
+---
+Problem Statement :
+---
+Communication Barriers
+---
+Limited Access to Sign Language Interpreters
+---
+Barriers in Education
+---
+Barriers in Healthcare & Public Services
+
+===== SLIDE 4 =====
+TEXT:
+---
+Project Objectives :
+---
+Facilitate communication between deaf people and others
+---
+Convert sign language into understandable text and speech.
+---
+Make sign language learning easier and interactive
+---
+Support students and teachers in learning and teaching sign language
+
+===== SLIDE 5 =====
+TEXT:
+---
+Target Users:
+---
+Deaf & Hard of Hearing
+Non-Sign Language Users
+Students & Learners
+Teachers & Trainers
+
+===== SLIDE 6 =====
+TEXT:
+---
+Project Scope
+---
+* In Scope
+---
+🗣️ Arabic Sign Language Recognition Using a Camera
+📝Sign-to-Text and Speech Conversion
+🤟Digital Sign Language Learning Platform
+ 📚 Student Learning Support
+🎓Teacher Content and Activity Management
+
+===== SLIDE 7 =====
+TEXT:
+---
+* Out of Scope
+---
+Standalone Mobile Application 
+Full Sentence Translation 
+Text-to-Sign Language Avatar 
+Support for All Sign Languages
+
+===== SLIDE 8 =====
+TEXT:
+---
+System Architecture
+---
+👤Browser
+---
+💻Frontend
+---
+⚙️Backend
+---
+🗄️Database
+---
+🤖AI
+
+===== SLIDE 9 =====
+TEXT:
+---
+Technology Stack
+---
+Frontend
+---
+Next.js 
+React
+Tailwind CSS 4
+---
+Backend
+---
+Strapi 5
+---
+AI Service
+---
+Fast API
+DTW
+
+===== SLIDE 10 =====
+TEXT:
+---
+How It Works :
+---
+Introduction
+---
+Upon entering the site, an introductory interface appears explaining the project's concept, objectives, and the services it offers.
+
+===== SLIDE 11 =====
+TEXT:
+---
+2. Login & User Type :
+---
+Users log in and select their role: Student or Teacher.
+
+===== SLIDE 12 =====
+TEXT:
+---
+3. Student Path 
+Letters, numbers, words, and a saved progress path; educational categories for deaf and hearing students
+
+===== SLIDE 13 =====
+TEXT:
+---
+4. Interactive test within the learning path
+It assesses understanding before unlocking the next level, with questions using real cues
+
+===== SLIDE 14 =====
+TEXT:
+---
+5. Live Sessions - Student Board 
+Scheduled sessions and archives with the professor, with a transition to self-learning.
+
+===== SLIDE 15 =====
+TEXT:
+---
+6-Student notifications
+Receive notifications about new lessons, activities, and updates.
+
+===== SLIDE 16 =====
+TEXT:
+---
+7-Professor's Board – Overview
+Students, upcoming broadcasts, assignments, and lesson statistics all in one place
+
+===== SLIDE 17 =====
+TEXT:
+---
+8-Teacher's Lesson Management
+Publishing educational content at beginner, intermediate, and advanced levels
+
+===== SLIDE 18 =====
+TEXT:
+---
+9- Assignments
+
+===== SLIDE 19 =====
+TEXT:
+---
+10- In-person sessions
+
+===== SLIDE 20 =====
+TEXT:
+---
+11- Classroom community (Professor's Portal)
+A controlled learning environment - classroom chat, message deletion, and muting
+
+===== SLIDE 21 =====
+TEXT:
+---
+12- My students
+
+===== SLIDE 22 =====
+TEXT:
+---
+Techniques used in simultaneous interpretation
+---
+FRONTEND
+Next.js (React) 
+Web Interface
+---
+BACKEND
+Strapi 
+Backend & APIs
+---
+RECOGNITION API
+FastAPI + Python
+AI Processing
+---
+COMPUTER VISION
+MediaPipe
+Hand Landmarks
+---
+RECOGNITION
+DTW
+Gesture Matching
+---
+DATABASE
+ Data Storage
+
+===== SLIDE 23 =====
+TEXT:
+---
+Real-Time Sign Language Translation
+---
+📷Camera
+      Capture Sign
+---
+✋ MediaPipe / CV
+    Hand Landmarks
+---
+🔄WebSocket
+     Real-Time Transfer
+---
+🤖FastAPI + DTW
+Sign Matching
+---
+📝🔊Text / Speech
+Translation
+
+===== SLIDE 24 =====
+TEXT:
+---
+Direct translation (from sign language to text and audio)
+---
+Tracking hands and face and matching them with the trained dictionary, along with displaying text and pronunciation.
+
+===== SLIDE 25 =====
+TEXT:
+---
+Performance Optimization  Strategies
+---
+📉 01   — Data Transfer
+Client-Side Feature Extraction
+138 features instead of raw video
+---
+⚡ 02 — Processing Speed
+Real-Time Client-Side Processing
+Up to 60 FPS
+Reduced server load
+---
+🔄 03 — Network Latency
+WebSocket Binary Protocol
+Real-time feature transfer
+< 80 ms end-to-end
+---
+🧠 04 — Matching Efficiency
+Optimized DTW
+Temporal resampling → 20 frames
+Sakoe-Chiba Band
+In-memory feature caching
+
+===== SLIDE 26 =====
+TEXT:
+---
+Test Category | Accuracy / Time
+---
+Single-Hand Gestures | 94.2%
+---
+Dual-Hand Gestures | 91.8%
+---
+Face-Proximity Signs | 89.5%
+---
+Average Latency | ~68 ms
+---
+Testing Results & Validation Metrics
+---
+Test Category | Accuracy / Time
+---
+Single-Hand Gestures | 94.2%
+---
+Dual-Hand Gestures | 91.8%
+---
+Face-Proximity Signs | 89.5%
+---
+Average Latency | ~68 ms
+---
+Face Mesh improved recognition of signs involving hand–face proximity
+
+===== SLIDE 27 =====
+TEXT:
+---
+Challenges We Faced
+---
+Real-Time Sign Language Recognition
+Recognition Accuracy
+Lighting & Background Variations
+System Integration
+Performance & Response Time
+
+===== SLIDE 28 =====
+TEXT:
+---
+How We Solved Challenges
+---
+Optimized the AI processing pipeline
+Improved data preprocessing and model evaluation
+Applied hand detection and image preprocessing
+Developed APIs for system integration
+Reduced unnecessary processing to improve response time
+
+===== SLIDE 29 =====
+TEXT:
+---
+Results
+---
+Real-Time Sign Recognition
+AI-Based Translation
+Interactive Learning
+System Integration
+Performance Evaluation
+
+===== SLIDE 30 =====
+TEXT:
+---
+Future Development
+---
+Larger Dataset
+Higher Accuracy
+More Sign Languages
+Voice-to-Sign Translation
+Advanced AI Models
+Large-Scale Deployment
+
+===== SLIDE 31 =====
+TEXT:
+---
+💰 Business Model & Monetization Plan
+---
+Freemium Model
+Premium Subscription
+ Institutional Plans
+B2B Partnerships
+Future Revenue Opportunities
+
+===== SLIDE 32 =====
+TEXT:
+---
+Thank You
+---
+SignSight – Breaking Communication Barriers Through Technology
+---
+Questions & Discussion

@@ -1,0 +1,43 @@
+{
+  "kind": "collectionType",
+  "collectionName": "class_enrollments",
+  "info": {
+    "singularName": "class-enrollment",
+    "pluralName": "class-enrollments",
+    "displayName": "Class Enrollment"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "student": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "teacher": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "teacherLesson": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::teacher-lesson.teacher-lesson"
+    },
+    "liveClass": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::live-class.live-class"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["booked", "attended", "cancelled"],
+      "default": "booked"
+    },
+    "chatMutedUntil": {
+      "type": "datetime"
+    }
+  }
+}

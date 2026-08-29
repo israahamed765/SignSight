@@ -1,0 +1,12 @@
+node_modules
+.tmp
+.cache
+build
+.git
+.env
+.env.*
+!.env.example
+data
+public/uploads
+Dockerfile*
+.dockerignore

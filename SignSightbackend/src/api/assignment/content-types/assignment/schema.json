@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "assignments",
+  "info": {
+    "singularName": "assignment",
+    "pluralName": "assignments",
+    "displayName": "Assignment"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "instructions": {
+      "type": "text"
+    },
+    "dueAt": {
+      "type": "datetime"
+    },
+    "maxScore": {
+      "type": "integer",
+      "default": 100
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["draft", "published"],
+      "default": "published"
+    },
+    "teacher": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "teacherLesson": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::teacher-lesson.teacher-lesson"
+    }
+  }
+}

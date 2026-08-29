@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "app_notifications",
+  "info": {
+    "singularName": "app-notification",
+    "pluralName": "app-notifications",
+    "displayName": "App Notification"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "message": {
+      "type": "text"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": ["session_live", "session_scheduled", "general"],
+      "default": "general"
+    },
+    "read": {
+      "type": "boolean",
+      "default": false
+    },
+    "link": {
+      "type": "string"
+    },
+    "recipient": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "liveClass": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::live-class.live-class"
+    }
+  }
+}

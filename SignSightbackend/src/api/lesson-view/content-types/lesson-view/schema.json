@@ -1,0 +1,35 @@
+{
+  "kind": "collectionType",
+  "collectionName": "lesson_views",
+  "info": {
+    "singularName": "lesson-view",
+    "pluralName": "lesson-views",
+    "displayName": "Lesson View"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "teacherLesson": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::teacher-lesson.teacher-lesson"
+    },
+    "student": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "firstOpenedAt": {
+      "type": "datetime"
+    },
+    "lastOpenedAt": {
+      "type": "datetime"
+    },
+    "openCount": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}

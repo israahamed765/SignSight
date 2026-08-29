@@ -1,0 +1,20 @@
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - --build-arg
+      - NEXT_PUBLIC_STRAPI_API_URL=$_STRAPI_URL
+      - --build-arg
+      - NEXT_PUBLIC_FASTAPI_URL=$_FASTAPI_URL
+      - --build-arg
+      - NEXT_PUBLIC_FASTAPI_WS_URL=$_FASTAPI_WS
+      - -t
+      - $_IMAGE
+      - .
+images:
+  - $_IMAGE
+substitutions:
+  _IMAGE: signsight-frontend
+  _STRAPI_URL: http://localhost:1337
+  _FASTAPI_URL: http://localhost:8000
+  _FASTAPI_WS: ws://localhost:8000/ws/translate

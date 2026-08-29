@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Strapi / uploads
+SignSightbackend/.tmp/
+SignSightbackend/public/uploads/*
+!SignSightbackend/public/uploads/.gitkeep
+
+# Next.js
+SignSightfront-main/.next/
+SignSightfront-main/out/
+
+# Tunnel
+.tunnel.log
+
+# IDE
+.idea/
+.vscode/
+
+# Sensitive local files
+teacher-access-codes.txt
+deploy/PUBLIC-LINK.txt
+
+# Documentation binaries (keep locally only — not for GitHub)
+*.docx
+*.pptx
+*.pdf
+
+# Large local-only assets (screenshots / seed DB — not needed on GitHub)
+docs/presentation-images/
+docs/ui-screenshots/
+docs/thesis-screens/
+SignSightbackend/data/data.db
+SignSightbackend/data/uploads/

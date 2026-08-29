@@ -1,0 +1,943 @@
+0000|Normal|University of Palestine
+0001|Normal|College of Software Engineering
+0002|Normal|
+0003|Normal|Sign Language Assistant
+0004|Normal|SLA
+0005|Normal|Group Leader:
+0006|Normal|Rania Akram Abu-Odeh – 120210477
+0007|Normal|Group Members:
+0008|Normal|Israa Nael Hamad – 120210456
+0009|Normal|Jamil Ibrahim Al-Masri – 120211720
+0010|Normal|Khetam Akram Al-Masri – 220210085
+0011|Normal|Karim Hamada Al-Bayari – 120210497
+0012|Normal|Ahed Jihad Al-Shaer – 120211341
+0013|Normal|Rania Akram Abu-Odeh – 120210477
+0014|Normal|
+0015|Normal|Supervision:
+0016|Normal|Dr. Iyad Al-Masri
+0017|Normal|This project is submitted in partial fulfillment of the requirements for the Bachelor’s degree in Software Engineering
+0018|Normal|
+0019|Normal|
+0020|Normal|
+0021|Normal|
+0022|Normal|
+0023|Normal|           
+0024|Normal|قال الله تعالى:
+0025|Normal|
+0026|Normal|
+0027|Normal|بسم الله الرحمن الرحيم
+0028|Normal|
+0029|Normal|
+0030|Normal|" أَلَمْ تَرَوْا أَنَّ اللَّهَ سَخَّرَ لَكُمْ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَأَسْبَغَ عَلَيْكُمْ نِعَمَهُ ظَاهِرَةً وَبَاطِنَةً ۗ وَمِنَ النَّاسِ مَنْ يُجَادِلُ فِي اللَّهِ بِغَيْرِ عِلْمٍ وَلَا هُدًى وَلَا كِتَابٍ مُنِيرٍ ".
+0031|Normal|
+0032|Normal|
+0033|Normal|صدق الله العظيم
+0034|Normal|
+0035|Normal|سورة لقمان، آية 20
+0036|Normal|
+0037|Normal|
+0038|Normal|
+0039|Normal|
+0040|Normal|
+0041|Normal|
+0042|Normal|
+0043|Normal|
+0044|Normal|
+0045|Normal|
+0046|Normal|Abstract 
+0047|Normal|
+0048|Normal|This project presents the development of an interactive web-based platform designed to translate Arabic text into sign language, with the objective of enhancing accessibility and communication for individuals who are deaf or hard of hearing. The proposed “Sign Language Assistant” functions as an intuitive educational and assistive tool that leverages a structured dictionary containing essential vocabulary, each linked to corresponding sign language video representations.
+0049|Normal|
+0050|Normal|The system features a user-friendly interface inspired by the familiar design of WhatsApp to ensure an accessible and seamless user experience. Developed using modern web technologies, including React and JavaScript, the platform provides full support for the Arabic language and right-to-left (RTL) orientation.
+0051|Normal|
+0052|Normal|By facilitating equal access to written content, this project contributes to advancing digital inclusion and reducing communication barriers for the hearing-impaired community.
+0053|Normal|
+0054|Normal|Keywords:
+0055|Normal|Sign Language 
+0056|Normal|Accessibility
+0057|Normal|Deaf and Hard of Hearing
+0058|Normal|React
+0059|Normal|RTL Interface
+0060|Normal|Assistive Technology
+0061|Normal|Arabic Text Translation
+0062|Normal|Digital Inclusion
+0063|Normal|TABLE OF CONTENTS
+0064|Normal|CHAPTER 1: INTRODUCTION  …………………………………7    
+0065|Normal|
+0066|Normal|   1.1       Background ______________________________________________ 7
+0067|Normal|   1.2        Motivation for the Research _______________________________________  8
+0068|Normal|   1.3        Problem Statement ______________________________________________  9
+0069|Normal|   1.4        Research Questions ______________________________________________  10
+0070|Normal|   1.5        Research Objectives ______________________________________________ 11 
+0071|Normal|   1.6        Significance of the Research _______________________________________  11
+0072|Normal|   1.7        Scope of the Research ____________________________________________  12
+0073|Normal|
+0074|Normal|CHAPTER 2 : LITERATURE REVIEW ......................................13
+0075|Normal|    2.1        Introduction ___________________________________________________13
+0076|Normal|    2.2       site importance _________________________________________________14
+0077|Normal|    2.3       site servies _____________________________________________________15
+0078|Normal|    2.4       Artificial Intelligence _____________________________________________17
+0079|Normal|    2.5       React Native ___________________________________________________ 19
+0080|Normal|    2.6       ReactJS _______________________________________________________  21
+0081|Normal|    2.7       Express.js ______________________________________________________25
+0082|Normal|    2.8       MongoDB _____________________________________________________  27
+0083|Normal|    2.9       Language Processing ____________________________________________  29
+0084|Normal|    2.10.     Related Work _________________________________________________  30
+0085|Normal|         2.10.1 SignSchool …………………………………………………………………………………………..….  30
+0086|Normal|         2.10.2 Lingvano …………………………………………………………………………………………..…….  32
+0087|Normal|         2.10.3 Hand Talk………………………………………………………………………………………..………  33
+0088|Normal|         2.10.4 VL2.Storybook ………………………………………………………………..........................   34
+0089|Normal|
+0090|Normal|    2.11       Comparison _________________________________________________   36
+0091|Normal|    2.12       Usability Evaluation __________________________________________   37
+0092|Normal|    2.13       Summary ___________________________________________________  40
+0093|Normal|
+0094|Normal|
+0095|Normal|CHAPTER 3 : RESERCH METHODOLOGY …………………………40
+0096|Normal|  3.1      Introduction __________________________________________________ 40
+0097|Normal|  3.2       Design Incremental Methology __________________________________  41
+0098|Normal|      3.2.1 Reasons for choosing this Model ………….................................................... 42
+0099|Normal|  3.3        Incremental # 1 Phases ________________________________________  43
+0100|Normal|       3.3.1 Analysis ………………………………………………………………………………….……………..  43
+0101|Normal|        3.3.2 Design ......................................................................................................... 44
+0102|Normal|        3.3.3 Code ……………………………………………………………………………………….…………….. 48
+0103|Normal|        3.3.4 Test …………………………………………………………………………………………….…………. 48
+0104|Normal|  3.3        Functional Requirments _______________________________________  49
+0105|Normal|  3.4        Non-Functional Requirment ____________________________________ 51
+0106|Normal|  3.5        Conclusion __________________________________________________ 52
+0107|Normal|
+0108|Normal|CHAPTER 4 : IMPLEMEVTATION AND EVALUATION …………53
+0109|Normal|   4.1      Introductio _________________________________________ 53
+0110|Normal|   4.2       Implementation __________________________________________ 54
+0111|Normal|         Splash Screen ……………………………………………………………………………………………….55
+0112|Normal|           About Project Screen …………………………………………………………………………………….56
+0113|Normal|           Features Screen …………………………………………………………………………………………….57
+0114|Normal|           Contact Screen …………………………………………………………………………………............. 58
+0115|Normal|           Account Creation Screen………………………………………………………………………………..59
+0116|Normal|           Login Screen…………………………………………………………………………………………………..60
+0117|Normal|           Home Screen………………………………………………………………………………………………….61
+0118|Normal|           Smart Dictionary Screen………………………………………………………………..……………….62
+0119|Normal|           Instant Translation and Video Upload Screen…………………………………….…………..63
+0120|Normal|           Saved Session Screen …………………………………………………………………………………….64
+0121|Normal|           Profile Screen ………………………………………………………………………………………………..65
+0122|Normal|           Training Screen ……………………………………………………………………………………………..66
+0123|Normal|
+0124|Normal|   4.3      EVALUATION _____________________________________________67
+0125|Normal|   4.5      Conclusion ______________________________________________ 73
+0126|Normal|
+0127|Normal|CHAPTER 5 : CONCLUSION AND FUTURE WORK …………...    74 
+0128|Normal|    5.1       Introduction ___________________________________________  74
+0129|Normal|    5.2      Future work _______________________________________  74
+0130|Normal|    5.3      Conclusion ____________________________________________   75
+0131|Normal|REFERENCES ………………………………………………………………………………………..……….…. 76
+0132|Normal|Appendix  : Questionnaire ...............................................................................  79
+0133|Normal|List of Figures
+0134|Normal|Figure ‎1: SignSchool ………………………………………………………………..…...……...  31
+0135|List Paragraph|Figure ‎2: Lingvano ……………………………………………………………………………….….……..  32
+0136|Normal|Figure ‎3: Hand Talk ……………………………………………………………………....……… 34
+0137|Normal|Figure ‎4: Storybook ………………………………………………………………….……..……  35
+0138|Normal|Figure 5 : Increment # 1 Phases…………………………………………………………….….……..  43
+0139|Normal|Figure ‎6:  Use Case Diagram………………………………………………………………….…………  45
+0140|Normal|Figure 7:  Class diagram……………………………………………………………………….………….  46
+0141|Normal|Figure 8 : Sequence diagrams ……………………………………………………………….….…….. 47
+0142|Normal|Figure 9 : Splash Screen …………………………………………………………………………………… 55
+0143|Normal|Figure  10 : About Project  Screen …………………………………………………………………….56
+0144|Normal|Figure 11 : Features Screen ………………………………………………………………………………57
+0145|Normal|Figure 12 : Contact Screen ……………………………………………………………….………………58
+0146|Normal|Figure 13 : Account Creation Screen …………………………………………………………………59
+0147|Normal|Figure 14 : Login Screen ……………………………………………………………………………………60
+0148|Normal|Figure 15 : Home Screen …………………………………………………………………………………..61
+0149|Normal|Figure 16 : Smart Dictionary Screen ………………………………………………………………….62
+0150|Normal|Figure 17 : Instant Translation and Video Upload Screen ………………………………… 63
+0151|Normal|Figure 18 : Saved Session Screen ………………………………………………………………..……64
+0152|Normal|Figure 19 : Profile Screen ……………………………………………………………………………….. 65
+0153|Normal|Figure 20 : Training ……………………………………………………………………………………….…66
+0154|Normal|List of Tables
+0155|Normal|Table 1: The comparison between the previous works……………………………….…… 37
+0156|Normal|Table 2 Questions related to Perceived usefulness section...............................  70
+0157|Normal|Table 3 Questions related to perceived ease of use section…………………………..… 71
+0158|Normal|Table 4 Questions related to the future use section……………………………….………. 72
+0159|Normal|
+0160|Normal|CHAPTER 1
+0161|Normal|INTRODUCTION 
+0162|List Paragraph|Background 
+0163|List Paragraph|Sign language is a comprehensive visual communication system used primarily by individuals who are deaf or hard of hearing. It possesses its own linguistic structure, including grammar, syntax, and expressive visual elements that distinguish it from spoken and written languages. Over recent years, global interest in sign languages has increased as societies recognize their importance in enabling equitable and inclusive communication.
+0164|List Paragraph|
+0165|List Paragraph|In the Arab region, awareness of Arabic Sign Language has grown, particularly with the expansion of digital learning environments and the rising need to support diverse communication methods. As digital platforms—such as websites, social media, and mobile applications—become central to everyday communication, the role of sign language in these environments has become increasingly significant. Many individuals with hearing impairments rely on sign language as their primary mode of understanding information, especially in contexts where written Arabic may be challenging or less accessible.
+0166|List Paragraph|
+0167|List Paragraph|The increasing prevalence of written digital content highlights the need for tools that help connect text-based information with visual sign-language representations. This demand aligns with global efforts toward enhancing digital inclusion by ensuring that technology accommodates the needs of all users, regardless of their communication preferences. In this context, a Sign Language Assistant represents an emerging approach that integrates linguistic resources with modern web technologies to support comprehension, learning, and accessibility.
+0168|List Paragraph|
+0169|List Paragraph|Developing such systems contributes to enriching the digital landscape with tools that bridge the gap between written Arabic and sign language. It also reflects the broader movement toward universal design, which seeks to create digital environments that are intuitive, accessible, and inclusive. This background underscores the importance of innovative digital solutions that respect linguistic diversity and promote meaningful participation for individuals who are deaf or hard of hearing.
+0170|List Paragraph|
+0171|List Paragraph|
+0172|List Paragraph|Motivatio for the Research 
+0173|Normal|The motivation behind this project arises from the growing need to support inclusive digital communication for individuals who are deaf or hard of hearing. As most online content is text-based, many users who rely on sign language face difficulties in understanding written Arabic. This gap highlights the importance of developing tools that connect written information with visual sign-language representations. Creating a Sign Language Assistant contributes to enhancing accessibility, promoting equal access to information, and supporting the integration of sign language into modern digital environments.
+0174|Normal|
+0175|List Paragraph|Problem Statement :
+0176|List Paragraph|
+0177|List Paragraph|Deaf and hard-of-hearing individuals often face significant challenges in communicating with people around them, especially when others do not understand sign language. | They also struggle to learn new words and sentences or understand spoken communication in daily situations such as school, hospitals, or work.  |  | Currently, there is a lack of accessible digital platforms that combine:  |  | Simple and interactive sign language learning  |  | Real-time translation of spoken voice into sign language  |  | Step-by-step lessons for letters, words, sentences, and numbers |  |  | This gap in tools leads to communication barriers that affect learning, social integration, and independence.  |  | Therefore, there is a strong need for an interactive web platform that enables deaf users to:  |  | Understand spoken words by converting voice into sign language  |  | Learn sign language gradually (letters – words – sentences – numbers)  |  | Improve daily communication skills |  |  | Sign Language Assistant aims to close this gap by providing an easy-to-use interface, interactive learning experience, and instant translation that supports independence and enhances inclusion in society.
+0178|List Paragraph|
+0179|List Paragraph|
+0180|List Paragraph|Research Questions:
+0181|List Paragraph|
+0182|List Paragraph|What are the biggest communication challenges you face in daily life? |  | 2. What tools or apps do you currently use for communication, and what problems do you face with them? |  | 3. In which situations do you feel a sign language assistant would help you the most? |  | 4. What is one innovative feature you would like to see in the app? |  | 5. What ideas or suggestions do you have to make the app more useful and accessible? |  | 6. Which features do you think are essential for the first version of the app? |  | 7. What would make you trust and rely on this app regularly?
+0183|List Paragraph|
+0184|List Paragraph|Research Objectives:
+0185|List Paragraph|
+0186|List Paragraph|This project aims to develop a simple platform that helps deaf users understand Arabic texts by converting them into sign language. The main objectives are as follows:
+0187|List Paragraph|
+0188|List Paragraph|To create a digital tool that converts Arabic text into sign language videos.
+0189|List Paragraph|To provide a dictionary containing a set of essential words in sign language.
+0190|List Paragraph|To design a user-friendly interface suitable for all user groups.
+0191|List Paragraph|To support the Arabic language and right-to-left (RTL) text direction.
+0192|Normal|
+0193|List Paragraph|Significance of the Research:
+0194|List Paragraph|
+0195|List Paragraph|The importance of this project lies in its role as an assistive tool for deaf individuals, contributing to:
+0196|List Paragraph|
+0197|List Paragraph|Facilitating the understanding of written Arabic content through sign language.
+0198|List Paragraph|Supporting communication between deaf individuals and their surrounding community in a simple and fast manner.
+0199|List Paragraph|Providing an initial digital solution that can be expanded later to include more words and functionalities.
+0200|List Paragraph|Raising awareness about the importance of developing technological tools for people with special needs.
+0201|List Paragraph|Opening the door for future development of a more advanced digital assistant capable of recognizing hand gestures and converting them into text, enabling two-way communication between deaf and hearing individuals.
+0202|Normal|
+0203|List Paragraph|Scope of the Research:
+0204|List Paragraph|
+0205|List Paragraph|The incremental development methodology helped us define a clear and structured scope for our project, in which the system is built gradually through small and successive stages. Each stage introduces new enhancements and expands the platform’s capabilities in an organized manner. Our project, Sign Language Assistant, is composed of three main components. The first component is a web-based learning interface that focuses on teaching the fundamentals of Arabic Sign Language through a well-organized set of videos covering common words, alphabet signs, and numbers, with clear visual demonstrations that facilitate the learning process. The second component is a speech-to-sign translation module, which allows the user to input spoken Arabic using a voice recognition feature. The system then converts the speech into text automatically and breaks it down into color-coded words, making it easier to interact with each segment. Each word is linked to its corresponding sign-language video from the available dictionary, enabling users to understand the meaning and view the sign representation in a simple and efficient manner. The third component provides an informational page that explains the purpose of the platform, its target users, and its usage instructions, contributing to a more comprehensive understanding of the system. The project targets two primary groups: deaf and hard-of-hearing individuals, as well as users who wish to learn the basics of Arabic Sign Language. The system aims to provide an accessible, user-friendly platform that enhances communication and supports learning. The scope of the project focuses on educational content and basic translation from speech to available sign videos.
+0206|List Paragraph|
+0207|List Paragraph|
+0208|List Paragraph|
+0209|List Paragraph|
+0210|List Paragraph|CHAPTER 2
+0211|List Paragraph|
+0212|List Paragraph|LITERATURE REVIEWS 
+0213|List Paragraph|
+0214|List Paragraph|2.1 Introduction:
+0215|List Paragraph|
+0216|List Paragraph|The background of this study and brief description of the study settings were introduced in the previous chapter. This chapter will continue on the discussion and ideas in previous work related to Events Organizer System. The discussion will go through some details related to the project.
+0217|List Paragraph|
+0218|List Paragraph|2.2 The importance of this site:
+0219|List Paragraph|
+0220|List Paragraph|The Sign Language Assistant website is an important digital tool that aims to support deaf and hard-of-hearing individuals by improving their access to Arabic written and spoken content. Many people who rely on sign language face difficulties in understanding text-based information, which creates communication barriers in daily life. This website helps reduce these barriers by providing a clear connection between Arabic language content and sign language representation.
+0221|List Paragraph|
+0222|List Paragraph|The website plays a significant role in enhancing accessibility and digital inclusion. By converting Arabic text and speech into sign language videos, users can understand information more easily without depending on others. This is especially useful in educational, social, and public environments where communication is essential.
+0223|List Paragraph|
+0224|List Paragraph|In addition, the site supports learning Arabic Sign Language through organized visual content and educational materials. It also helps hearing users learn basic sign language, which contributes to better communication between deaf and hearing individuals. Overall, the importance of this site lies in its ability to provide an accessible, simple, and effective solution that supports inclusive communication using modern web technologies.
+0225|List Paragraph|
+0226|List Paragraph|2.3 Service offered by the site :
+0227|List Paragraph|
+0228|List Paragraph|The Sign Language Assistant system offers a set of technical and educational services designed to support sign language users and enhance their ability to interact with written and spoken content. The main services include: | 1. Speech-to-Text Service | The platform provides an automatic speech recognition service that utilizes signal processing techniques and AI models to convert spoken language into accurate written text. This service is considered a fundamental step in facilitating real-time communication between hearing individuals and people with hearing impairments. | 2. Text-to-Sign Translation Service | This service processes the input text and links it to a specialized database containing instructional videos that represent the corresponding signs for each word or phrase. This enables the translation of written content into sequential and clear sign language video clips. | 3. Real-Time Sign Translation | The platform offers the ability to obtain instant translation—whether from written text or live speech—into sign language videos. This service supports practical use in educational, professional, and public settings, thereby enhancing social inclusion for deaf individuals. | 4. Self-Learning Module for Sign Language | The platform provides an interactive educational environment for learning the fundamentals of sign language in a gradual manner. The educational module includes: | • Lessons for letters and numbers | • Videos and images illustrating commonly used words | • Content structured across multiple learning levels | • Simple exercises to assess user progress | This service aims to improve communication skills for both deaf users and new learners. | 5. Sign Language Video Library | The platform includes a comprehensive visual library containing video clips categorized by topics such as daily life, health, education, technology, and more. The library allows users to quickly search for specific signs when needed. | 6. Accessible User Interface | The user interface is designed according to accessibility standards, ensuring ease of use through: | • Simplified interface elements | • Clear color contrast | • Controls optimized for various devices | This aims to provide an efficient and user-friendly experience for all users, especially those with hearing impairments. | 7. Onboarding and User Guidance | The platform offers comprehensive guidance for new users, including instructions on how to use the services, how to view sign videos, and how to select appropriate learning modules. This service helps reduce the learning curve and enhances user experience. | 8. Inclusive Communication Support | The system enables hearing individuals to acquire basic sign language skills, thereby improving communication with deaf individuals and contributing to a more inclusive environment in educational, professional, and social settings.
+0229|List Paragraph|
+0230|List Paragraph|2.4 Artificial intelligence and how it helps us on the site:
+0231|List Paragraph|
+0232|List Paragraph|Artificial Intelligence (AI) represents the core foundation on which the Sign Language Assistant system relies to deliver its services efficiently and accurately. AI enhances the user experience through several technical and functional aspects, the most important of which are the following:  |  | 1. Speech Recognition  |  | AI is utilized in developing speech recognition models that:  | Analyze audio waveforms  | Identify spoken words with high accuracy  | Convert speech into text that can be processed |  |  | How it supports the platform: | Enables deaf users to follow spoken conversations instantly through machine-generated text.  |  | 2. Natural Language Processing (NLP)  |  | The system employs Natural Language Processing techniques to understand the input text and identify relevant keywords and phrases.  |  | How it supports the platform:  |  | Segmenting sentences into words suitable for sign translation  | Handling words with multiple meanings  | Improving the accuracy of linking text with the appropriate sign-language video  |  | 3. Semantic Mapping of Words to Signs  |  | AI assists in building a semantic mapping layer that connects each word or phrase to its corresponding sign in the database.  |  | How it supports the platform: | Automatically converts text into an organized sequence of accurate sign-language videos.  |  | 4. Enhancing Real-Time Translation  |  | The platform uses AI algorithms to ensure fast and smooth display of videos while minimizing delay between speech and translation.  |  | How it supports the platform:  | Provides near real-time translation  | Improves the flow and clarity of sign display  |  | 5. Personalization and User Adaptation  |  | AI can analyze user interactions by tracking:  | Frequently searched signs  | Learning progress  | Suitable lesson levels |  |  | How it supports the platform: | Delivers a more personalized and effective learning experience for each user.  |  | 6. Smart Educational Content Development  |  | AI contributes to analyzing user learning patterns and recommending:  | Additional lessons  | Reinforcement materials  | Commonly used words
+0233|List Paragraph| | How it supports the platform: | Accelerates sign-language learning and enhances user comprehension.  |  | 7. Accessibility Enhancement  |  | AI helps optimize the interface by:  | Improving usability  | Providing visual or auditory guidance  | Detecting and correcting user input errors
+0234|List Paragraph|
+0235|List Paragraph|2.5 Programming languages:
+0236|List Paragraph|
+0237|List Paragraph|React Native
+0238|List Paragraph|A Sign Language Learning Website is an online platform designed to teach sign language to users through visual, interactive, and structured lessons. Such websites use videos, animations, quizzes, and dictionaries to make learning accessible, engaging, and effective. By leveraging web technologies like HTML, CSS, JavaScript, and React, these platforms can reach a wide audience without requiring users to install mobile apps.
+0239|List Paragraph|
+0240|List Paragraph|A well-designed website can provide a smooth and responsive user experience, with quick access to learning resources, interactive exercises, and real-time feedback. Unlike mobile apps, web platforms are accessible from any device with a browser, making them highly versatile. Many educational platforms and institutions have successfully used web-based sign language learning systems, proving that this approach is effective, scalable, and cost-efficient.
+0241|List Paragraph|
+0242|List Paragraph|Advantages:
+0243|List Paragraph|
+0244|List Paragraph|Accessibility: Users can access lessons from any device with an internet connection.
+0245|List Paragraph|
+0246|List Paragraph|Interactivity: Incorporates quizzes, videos, and animations for better learning engagement.
+0247|List Paragraph|
+0248|List Paragraph|Cost-Effective: No need to develop separate mobile apps for different platforms.
+0249|List Paragraph|
+0250|List Paragraph|Scalability: Easy to update content and add new features.
+0251|List Paragraph|
+0252|List Paragraph|Community Support: Users can share progress, communicate, and collaborate online.
+0253|List Paragraph|
+0254|List Paragraph|
+0255|List Paragraph|Disadvantages:
+0256|List Paragraph|
+0257|List Paragraph|Internet Dependency: Requires a stable internet connection to access content.
+0258|List Paragraph|
+0259|List Paragraph|Limited Offline Functionality: Unlike mobile apps, most features are unavailable offline.
+0260|List Paragraph|
+0261|List Paragraph|Performance Issues: Websites may load slower on low-end devices or weak networks.
+0262|List Paragraph|
+0263|List Paragraph|Browser Compatibility: Differences between browsers may affect display and functionality.
+0264|List Paragraph|
+0265|List Paragraph|
+0266|List Paragraph|2.6 ReactJs
+0267|List Paragraph| Introduction
+0268|List Paragraph|
+0269|List Paragraph|ReactJS is one of the most popular JavaScript libraries used for building dynamic and interactive user interfaces. It is widely adopted in modern web development because of its component-based architecture, performance, and flexibility. In a graduation project focused on creating a “Sign Language Assistant Website,” ReactJS offers strong tools for building responsive pages, real-time translation features, sign-language learning modules, and interactive user experiences.
+0270|List Paragraph|
+0271|List Paragraph|
+0272|List Paragraph|
+0273|List Paragraph|Why ReactJS for a Sign Language Assistant Website?
+0274|List Paragraph|
+0275|List Paragraph|A Sign Language Assistant website typically includes:
+0276|List Paragraph|
+0277|List Paragraph|Real-time translation (text ↔ sign language animations/videos)
+0278|List Paragraph|
+0279|List Paragraph|A sign dictionary
+0280|List Paragraph|
+0281|List Paragraph|Learning modules for new signs
+0282|List Paragraph|
+0283|List Paragraph|User quizzes and progress tracking
+0284|List Paragraph|
+0285|List Paragraph|Accessible design for hearing-impaired users
+0286|List Paragraph|
+0287|List Paragraph|
+0288|List Paragraph|ReactJS is suitable for these features because it supports:
+0289|List Paragraph|
+0290|List Paragraph|Fast rendering
+0291|List Paragraph|
+0292|List Paragraph|Reusable UI components
+0293|List Paragraph|
+0294|List Paragraph|Smooth animations
+0295|List Paragraph|
+0296|List Paragraph|Integration with APIs and machine learning models
+0297|List Paragraph|
+0298|List Paragraph|
+0299|List Paragraph|
+0300|List Paragraph|
+0301|List Paragraph|Advantages of Using ReactJS
+0302|List Paragraph|
+0303|List Paragraph|Component-Based Architecture
+0304|List Paragraph|
+0305|List Paragraph|React allows developers to break the UI into reusable components such as:
+0306|List Paragraph|
+0307|List Paragraph|Sign card components
+0308|List Paragraph|
+0309|List Paragraph|Video/animation components
+0310|List Paragraph|
+0311|List Paragraph|Quiz components
+0312|List Paragraph|This makes the website easier to update and maintain.
+0313|List Paragraph|
+0314|List Paragraph|
+0315|List Paragraph|High Performance with Virtual DOM
+0316|List Paragraph|
+0317|List Paragraph|The Virtual DOM improves speed when updating animations, sign videos, and interactive elements—important for accessibility tools.
+0318|List Paragraph|
+0319|List Paragraph|Strong Ecosystem
+0320|List Paragraph|
+0321|List Paragraph|React works with:
+0322|List Paragraph|
+0323|List Paragraph|TailwindCSS or Material UI (for styling)
+0324|List Paragraph|
+0325|List Paragraph|Redux or Context API (for state management)
+0326|List Paragraph|
+0327|List Paragraph|TensorFlow.js or ML models (for sign recognition)
+0328|List Paragraph|
+0329|List Paragraph|
+0330|List Paragraph|Cross-Platform Possibilities
+0331|List Paragraph|
+0332|List Paragraph|ReactJS can be combined with React Native to build a mobile version of the Sign Language Assistant using the same logic.
+0333|List Paragraph|
+0334|List Paragraph|Large Community & Documentation
+0335|List Paragraph|
+0336|List Paragraph|Easy to find tutorials, open-source libraries, and support for accessibility features.
+0337|List Paragraph|
+0338|List Paragraph|
+0339|List Paragraph|
+0340|List Paragraph|Disadvantages of Using ReactJS
+0341|List Paragraph|
+0342|List Paragraph|Requires Learning Additional Tools
+0343|List Paragraph|
+0344|List Paragraph|React alone is not enough; you must also learn:
+0345|List Paragraph|
+0346|List Paragraph|State management (Redux/Context API)
+0347|List Paragraph|
+0348|List Paragraph|Routing (React Router)
+0349|List Paragraph|
+0350|List Paragraph|Build tools (Vite/Webpack)
+0351|List Paragraph|
+0352|List Paragraph|
+0353|List Paragraph|Fast-Changing Ecosystem
+0354|List Paragraph|
+0355|List Paragraph|Frequent updates and new packages may overwhelm beginners.
+0356|List Paragraph|
+0357|List Paragraph|SEO Limitations
+0358|List Paragraph|
+0359|List Paragraph|React is client-side, so search engine crawling may be less effective unless using Next.js.
+0360|List Paragraph|
+0361|List Paragraph|Complexity of State Management
+0362|List Paragraph|
+0363|List Paragraph|Large projects like sign recognition or real-time translation may require advanced state handling.
+0364|List Paragraph|
+0365|List Paragraph| 2.7 Express.js :
+0366|List Paragraph|
+0367|List Paragraph|Express.js is a fast, minimalist web framework for Node.js, a JavaScript runtime built on Chrome's V8 JavaScript engine. It is selected as the primary backend technology for the Sign Language Assistant project due to its efficiency and speed in building robust Application Programming Interfaces (APIs). | In this project, Express.js will serve as the essential middleware layer, managing requests from the front-end interfaces (web and mobile applications) and facilitating communication with the Sign Library Database and the Language Processing Engine.  |  | Core Functions of Express.js in the Project: | 1. Translation Request Handling: It receives Arabic text or speech input requests from the user interface, routes them to the Natural Language Processing (NLP) unit (which may be a separate Python service), and swiftly retrieves the resulting sequence of sign language video links to return to the client. | 2. Sign Library Management (ASLDB): It manages all CRUD (Create, Read, Update, Delete) operations for the sign language video metadata stored in the database. | 3. User and Learning Management: It handles user authentication, session management, storing learner progress within the educational modules, and managing personalized settings like favorited signs.  |  | Advantages: | 1. High Performance: Excellent for handling a high volume of concurrent, real-time translation requests due to Node.js's asynchronous I/O model. | 2. Fast Development Cycle: Allows developers to rapidly build the necessary core APIs for the translation engine, learning modules, and user management. | 3. Code Unification: Uses JavaScript/TypeScript, enabling the use of a single language across both the frontend and backend, which simplifies maintenance. | 4. Robust Routing: Provides a clean and structured way to define API endpoints for all system functions (e.g., /translate, /learning/progress). | 5. Large Ecosystem: Access to a vast number of readily available middleware modules to add features like security, logging, and database connections. | 6. Database Agnostic: Flexible integration with any modern database (e.g., MongoDB, PostgreSQL) needed to store the large Sign Library Metadata.  |  | Disadvantages: | 1. Limited Built-in Security: Requires relying on external middleware (e.g., Helmet) to implement essential security features and protect APIs, as it doesn't offer comprehensive built-in security. | 2. Unopinionated Structure: Its minimalist nature means the team must define and enforce strict organizational standards to maintain code quality and scalability. | 3. Limited Real-time Support: While sufficient for API calls, complex real-time needs (e.g., continuous live chat translation) require integration with dedicated tools like Socket.IO. | 4. No Built-in Templating Engine: Not a major issue, as the project uses Express solely for API data serving, relying on the frontend framework (React) for visual rendering.
+0368|List Paragraph|
+0369|List Paragraph|
+0370|List Paragraph|2.8 Database: MongoDB
+0371|List Paragraph|MongoDB is selected as the primary database management system for the "Sign Language Assistant" project. As a leading NoSQL database, MongoDB stores data in flexible, JSON-like documents, making it the ideal choice for handling the diverse and evolving data requirements of sign language translation and educational content.
+0372|List Paragraph|
+0373|List Paragraph|Importance of MongoDB to the Project
+0374|List Paragraph|1. Handling Unstructured Data: The Sign Language Database (ASLDB) contains complex metadata for each sign (e.g., video paths, grammatical tags, alternative meanings). MongoDB’s document model allows for storing this varied information without a rigid schema.
+0375|List Paragraph|2. Seamless Integration: MongoDB integrates perfectly with the Express.js backend (part of the MERN stack), enabling fast data retrieval and high performance for real-time translation requests.
+0376|List Paragraph|3. User Progress Tracking: It provides an efficient way to store dynamic user profiles and track their learning progress across different modules in the educational interface.
+0377|List Paragraph|
+0378|List Paragraph|Advantages of MongoDB for the Project
+0379|List Paragraph|• Schema Flexibility: Allows the development team to add new features or data types to the sign library (like regional dialects) without downtime or complex migrations.
+0380|List Paragraph|• High Scalability: Its horizontal scaling capabilities (sharding) ensure the platform can support a growing number of users and an expanding library of sign videos.
+0381|List Paragraph|• High Performance: Optimized for high-speed read operations, which is crucial for fetching sign video sequences instantly during the translation process.
+0382|List Paragraph|• Developer Productivity: The document-based structure maps directly to the objects used in the application's code, speeding up the development cycle.
+0383|List Paragraph|
+0384|List Paragraph|Disadvantages of MongoDB in the Project Context:
+0385|List Paragraph|• Complex Relations: Unlike relational databases, managing complex relationships between different data entities (e.g., linking specific users to complex learning analytics) requires careful design to avoid data duplication.
+0386|List Paragraph|• Memory Usage: MongoDB can be memory-intensive as it relies on system RAM to provide high performance for data operations.
+0387|List Paragraph|• Initial Configuration: Setting up robust security and indexing for a large dataset requires expertise to ensure the database remains secure and fast as it grows.
+0388|List Paragraph|
+0389|List Paragraph|2.9 Language Processing and AI Engine (Python & NLP Libraries)
+0390|List Paragraph|
+0391|List Paragraph|The Natural Language Processing (NLP) Engine is the most critical component of the system, necessary to fulfill the translation function from Arabic text/speech into a sign language sequence. Python is chosen as the core language for this engine due to its superior features in handling AI algorithms and processing textual data.
+0392|List Paragraph|
+0393|List Paragraph|Importance of Python to the Project:-
+0394|List Paragraph|1. Natural Language Processing (NLP): Python provides robust libraries specialized in analyzing Arabic text, enabling sentence tokenization, key word identification, and structural analysis of the input to ensure accurate mapping to sign language concepts.
+0395|List Paragraph|2. AI Model Development: Python serves as the ideal environment for developing and training future models that can improve translation accuracy (e.g., automatically applying Sign Language Grammar rules) or predict the most appropriate sign based on context.
+0396|List Paragraph|3. Large Data Handling: Python facilitates the processing, cleaning, and efficient management of the large dataset required for the Arabic Sign Language Database (ASLDB).
+0397|List Paragraph|
+0398|List Paragraph|Advantages of Python for the Project:-
+0399|List Paragraph|1. Effectiveness in NLP: It is the de facto standard language in the fields of language processing and machine learning, ensuring high efficiency and accuracy in Arabic text analysis.
+0400|List Paragraph|2. Advanced Testing Capabilities: Offers powerful tools for testing the accuracy of translation models and text analysis components.
+0401|List Paragraph|3. Easy Integration: The Python engine can be smoothly integrated with the backend (Express.js) using specialized small, dedicated web services (Microservices) for effective data exchange.
+0402|List Paragraph|
+0403|List Paragraph|Disadvantages of Python in the Project Context:-
+0404|List Paragraph|1. Slower Execution for Non-Computational Tasks: While fast in data processing, Python can be slower than Node.js in general I/O operations; thus, it must be separated as a microservice dedicated only to complex computational tasks.
+0405|List Paragraph|2. Environment Maintenance: Requires careful management of Python libraries and virtual environments to ensure stable deployment and compatibility with the operating server.
+0406|List Paragraph|
+0407|List Paragraph|2.10 Related Work
+0408|List Paragraph|
+0409|List Paragraph|2.10.1 SignSchool
+0410|List Paragraph|
+0411|List Paragraph|
+0412|List Paragraph|Figure ‎1: SignSchool 
+0413|List Paragraph| Advantages:
+0414|List Paragraph|
+0415|List Paragraph|Interactive Learning: The platform offers lessons categorized by topics (such as food, travel, family), making it easy for learners to choose what suits them.
+0416|List Paragraph|
+0417|List Paragraph|Visual Dictionary: Contains a large library of videos demonstrating how to perform signs.
+0418|List Paragraph|
+0419|List Paragraph|Interactive Exercises: Help reinforce understanding and practical application.
+0420|List Paragraph|
+0421|List Paragraph|
+0422|List Paragraph| Disadvantages:
+0423|List Paragraph|
+0424|List Paragraph|No Arabic Support: The platform focuses only on American Sign Language (ASL) and does not offer content in Arabic or Arab Sign Language.
+0425|List Paragraph|
+0426|List Paragraph|No Speech-to-Text Support: It cannot be used for real-time conversations between deaf and hearing individuals.
+0427|List Paragraph|
+0428|List Paragraph|No Automatic Linking Between Words and Videos: Users need to manually search for signs, which slows down interaction.
+0429|List Paragraph|
+0430|List Paragraph|
+0431|List Paragraph|2.10.2 Lingvano
+0432|List Paragraph|
+0433|List Paragraph|
+0434|List Paragraph|Figure ‎2: Lingvano
+0435|List Paragraph| Advantages:
+0436|List Paragraph|
+0437|List Paragraph|User-Friendly Interface: A simple, attractive design that makes navigation and learning easy.
+0438|List Paragraph|
+0439|List Paragraph|Short and Focused Lessons: Suitable for self-learning in short periods of time.
+0440|List Paragraph|
+0441|List Paragraph|Interactive Quizzes: Enhance vocabulary retention and understanding of signs.
+0442|List Paragraph|
+0443|List Paragraph|
+0444|List Paragraph| Disadvantages:
+0445|List Paragraph|
+0446|List Paragraph|Focused on Learning Only: Does not provide tools for instant communication or real-time translation.
+0447|List Paragraph|
+0448|List Paragraph|No Arabic Support: Limited to European languages and does not include Arabic or Arab Sign Language.
+0449|List Paragraph|
+0450|List Paragraph|No Direct Conversion of Arabic Content to Signs: Which limits its use in Arabic environments or with Arabic speakers.
+0451|List Paragraph|
+0452|List Paragraph|2.10.3 Hand Talk
+0453|List Paragraph|
+0454|List Paragraph|Hand Talk is one of the most popular applications worldwide for translating written text into sign language. It relies on a 3D virtual avatar named “Hugo” who performs signs in Brazilian Sign Language (LIBRAS) instantly when a user enters a word or sentence. The application is widely used in Brazilian educational institutions to improve communication with deaf individuals.
+0455|List Paragraph|Figure ‎3: Hand Talk
+0456|List Paragraph| Advantages:
+0457|List Paragraph|These are the major advantages provided : 
+0458|List Paragraph|   • Instant text-to-sign translation.
+0459|List Paragraph|   • Simple and user-friendly interface.
+0460|List Paragraph|   • Widely used in education for teaching 
+0461|List Paragraph|       Vocabulary
+0462|List Paragraph|Disadvantages:
+0463|List Paragraph|These are some of the disadvantages: 
+0464|List Paragraph|    • No support for Arabic language.
+0465|List Paragraph|    • Relies on an avatar, which may  
+0466|List Paragraph|         Reduce sign accuracy.
+0467|List Paragraph|    • No Arabic voice-to-sign translation.
+0468|List Paragraph|
+0469|List Paragraph|
+0470|Normal|2.10.4 VL2 Storybook 
+0471|List Paragraph|
+0472|List Paragraph|collection of story-based applications designed specifically for deaf children. The apps combine written text, audio narration, and videos in American Sign Language (ASL). They are developed based on educational research to enhance children’s reading and language skills through interactive storytelling.
+0473|List Paragraph|
+0474|List Paragraph|
+0475|List Paragraph|Figure ‎4: Storybook
+0476|List Paragraph| Advantages:
+0477|List Paragraph| • Engaging educational stories combining written text and sign
+0478|List Paragraph| language
+0479|List Paragraph| • Interactive design that encourages
+0480|List Paragraph| exploration and comprehension.
+0481|List Paragraph| • Supports bilingual learning (text +
+0482|List Paragraph| signing) for early literacy.
+0483|List Paragraph|
+0484|List Paragraph|Disadvantages:
+0485|List Paragraph| • Limited number of available
+0486|List Paragraph| storybooks.
+0487|List Paragraph| • Designed mainly for children, not
+0488|List Paragraph| suitable for adults..
+0489|List Paragraph| • Supports ASL only, with no
+0490|List Paragraph| multi–sign-language options.
+0491|List Paragraph|
+0492|List Paragraph|2.11 Comparison
+0493|List Paragraph|
+0494|List Paragraph|The comparison between the previous works is shown in the table below.
+0495|List Paragraph|
+0496|List Paragraph| Table 1: The comparison between the previous works
+0497|List Paragraph|
+0498|List Paragraph|
+0499|List Paragraph|
+0500|List Paragraph|2.12 Usability evaluation:
+0501|List Paragraph|
+0502|List Paragraph|The usability evaluation of the sign language project was conducted to assess how effectively, efficiently, and satisfactorily users can interact with the system. The evaluation focused on determining whether the system meets user needs, is easy to learn, and provides a positive user experience, especially for individuals who rely on sign language for communication.
+0503|List Paragraph|
+0504|List Paragraph|Evaluation Method
+0505|List Paragraph|
+0506|List Paragraph|A user-based evaluation approach was adopted. This method involved real users interacting with the system and providing feedback based on predefined usability criteria. The evaluation was carried out through task-based testing followed by a questionnaire to collect qualitative and quantitative data.
+0507|List Paragraph|
+0508|List Paragraph|Participants
+0509|List Paragraph|
+0510|List Paragraph|The evaluation involved a group of users representing the target audience of the system. Participants included individuals familiar with sign language as well as general users. This ensured that the system was evaluated from different perspectives, covering both experienced and inexperienced users.
+0511|List Paragraph|
+0512|List Paragraph|Procedure
+0513|List Paragraph|
+0514|List Paragraph|Participants were asked to complete a set of predefined tasks using the system, such as navigating the interface, accessing sign language content, and interacting with core features. During the tasks, users were observed to identify any difficulties or errors encountered. After completing the tasks, participants were asked to fill out a questionnaire to express their opinions regarding the system.
+0515|List Paragraph|
+0516|List Paragraph|Evaluation Criteria
+0517|List Paragraph|
+0518|List Paragraph|The usability of the system was evaluated based on the following criteria:
+0519|List Paragraph|Ease of Use: How simple and intuitive the system is for users.
+0520|List Paragraph|Learnability: How quickly users can understand and use the system without prior training.
+0521|List Paragraph|Efficiency: How fast users can complete tasks using the system.
+0522|List Paragraph|User Satisfaction: The level of comfort and satisfaction users experience while using the system.
+0523|List Paragraph|Error Handling: How well the system prevents errors and helps users recover from them.
+0524|List Paragraph|
+0525|List Paragraph|Results and Analysis
+0526|List Paragraph|
+0527|List Paragraph|The results indicated that most users were able to complete the assigned tasks successfully with minimal difficulty. The system was generally perceived as easy to use and intuitive. Users reported high satisfaction levels, particularly regarding the clarity of the interface and the accessibility of sign language content. Minor usability issues were identified, mainly related to navigation, which can be improved in future versions of the system.
+0528|List Paragraph|
+0529|List Paragraph|Conclusion
+0530|List Paragraph|
+0531|List Paragraph|The usability evaluation demonstrated that the system meets its intended usability goals and provides a user-friendly experience. The feedback obtained from users confirms that the system is effective in supporting sign language communication. Based on the evaluation results, the system is considered usable and suitable for its target audience, with minor improvements recommended for further enhancement.
+0532|List Paragraph|
+0533|List Paragraph|2.13 Summary:
+0534|List Paragraph|
+0535|List Paragraph|The Sign Language Assistant project aims to provide a fully integrated digital platform for translating spoken and written Arabic into Arabic Sign Language. A modern and scalable technology stack was selected to ensure maximum efficiency and performance across all components. The system relies on component separation: Python and specialized NLP libraries form the core of the AI engine, responsible for analyzing and understanding Arabic text and processing its grammatical structure for sign translation. The backend utilizes Express.js (built on Node.js) with JavaScript/TypeScript to serve as a fast and reliable bridge for managing API requests and data exchange. MongoDB is used as the database for its flexibility in storing the complex metadata of the sign language video library. Finally, the frontend and application are developed using React Native to create a unified and efficient mobile application running on both iOS and Android, ensuring comprehensive user accessibility.
+0536|List Paragraph|
+0537|List Paragraph|CHAPTER 3
+0538|List Paragraph|RESERCH METHODOLOGY
+0539|List Paragraph|
+0540|List Paragraph|3.1 Introduction : 
+0541|List Paragraph|This chapter presents the research and development methodology adopted in the Sign Language Assistant project. The methodology integrates an applied research approach with an Incremental Software Development Model in order to ensure systematic investigation of the problem domain and structured implementation of the system. The applied research component guides the understanding of accessibility requirements for deaf and hard-of-hearing users, while the incremental model structures the technical development into successive, functional increments. By combining both approaches, the project ensures that user needs, research insights, and technical design decisions are aligned throughout the development lifecycle.
+0542|List Paragraph|
+0543|List Paragraph|3.2 Design Incremental Methology: 
+0544|List Paragraph|
+0545|List Paragraph|The project employs a dual methodological framework:
+0546|List Paragraph|	1.	Applied Research Methodology
+0547|List Paragraph|	2.	Incremental Software Development Model
+0548|List Paragraph|
+0549|List Paragraph|Applied Research Methodology
+0550|List Paragraph|
+0551|List Paragraph|The applied research methodology focuses on identifying accessibility challenges faced by the target user group, reviewing relevant studies and platforms, and defining system requirements accordingly. Activities in this phase included:
+0552|List Paragraph|Problem definition and research orientation
+0553|List Paragraph|Literature review regarding deaf accessibility and sign language technologies
+0554|List Paragraph|Requirements elicitation and user considerations
+0555|List Paragraph|Conceptual modeling of the proposed solution
+0556|List Paragraph|
+0557|List Paragraph|Outputs from this stage informed the design decisions and specifications used in the development phase.
+0558|List Paragraph|
+0559|List Paragraph|Incremental Software Development Model
+0560|List Paragraph|
+0561|List Paragraph|The incremental model was adopted to implement the system in multiple increments. Each increment involved repeating the stages of analysis, design, coding, and testing. This approach allows the system to evolve progressively while enabling early internal validation and refinement.
+0562|List Paragraph|Increment 1: Basic text-to-sign visualization
+0563|List Paragraph|Increment 2: Speech input and improved media structure
+0564|List Paragraph|Increment 3: Enhanced interface and content organization
+0565|List Paragraph|
+0566|List Paragraph|Combining the applied research methodology with the incremental model ensures that theoretical findings and user needs drive the project, while iterative implementation supports functionality, usability, and future extensibility.
+0567|List Paragraph|
+0568|List Paragraph|3.2.1 Reasons for choosing this Model:
+0569|List Paragraph|
+0570|List Paragraph|
+0571|List Paragraph|
+0572|List Paragraph|
+0573|List Paragraph|3.3 Increment # 1 Phases : 
+0574|List Paragraph|
+0575|List Paragraph|Figure 5 : Increment # 1 Phases
+0576|List Paragraph|
+0577|List Paragraph|            3.3.1 Analysis:
+0578|List Paragraph|The analysis phase is a crucial part of the project methodology. This phase involves understanding and defining the requirements of the project, as well as identifying potential risks or issues that could affect the project’s success. Spending sufficient time in the analysis phase ensures that the project is clearly defined and a structured plan is in place to proceed. Inadequate analysis may lead to misunderstandings, confusion, delays, and increased costs. | For our Sign Language Assistant Web Project, we first identified the target users. The main users are people who are deaf or hard of hearing, as well as teachers and students who interact with them. We then conducted interviews with potential users and stakeholders to gather appropriate solutions and understand their specific needs. | A preliminary vision of the project was created by drawing a prototype, discussing it with stakeholders, and testing both functional and non-functional requirements. Adjustments were considered as the project progressed to ensure a user-friendly, efficient, and inclusive design.
+0579|List Paragraph|
+0580|List Paragraph|
+0581|List Paragraph|            3.3.2 Design : 
+0582|List Paragraph|
+0583|List Paragraph|The design stage begins after the requirements have been collected, analyzed, and the prototype has been created, in order to clarify the analyzed requirements.
+0584|List Paragraph|
+0585|List Paragraph|
+0586|List Paragraph|The method of structuring UML diagrams is the most effective because it provides a common language and set of symbols that can be used to represent the various components of a system in a clear and consistent manner and to facilitate communication between developers and product managers.
+0587|List Paragraph|
+0588|List Paragraph|
+0589|List Paragraph|Use Case Diagram
+0590|List Paragraph|Use cases are an effective requirement capture technique that makes requirements available for review by avoiding any implementation bias in the requirements.
+0591|List Paragraph|
+0592|List Paragraph|
+0593|List Paragraph|The use case itself is an interaction between a user and the system, or a system with another system, in order to reach the desired goal. It is used to describe the relationships between internal and external actors, using the term "actor" to describe the person or system that wants to reach a specific goal.
+0594|List Paragraph|
+0595|List Paragraph|
+0596|List Paragraph|
+0597|List Paragraph|Figure ‎6: Use Case Diagram
+0598|List Paragraph|
+0599|List Paragraph|Class diagrams
+0600|List Paragraph|It is a static topology diagram that shows the system architecture by showing the system classes, their processes, properties, and the relationships between objects.
+0601|List Paragraph|
+0602|List Paragraph|
+0603|List Paragraph|The class diagram is the fundamental building block of object-oriented modeling. It is used for general conceptual modeling of the structure of the application and for detailed modeling, translating the models into programming code. We can also use class diagrams for data modeling.
+0604|List Paragraph|
+0605|List Paragraph|
+0606|List Paragraph|
+0607|List Paragraph|Figure 7: Class diagram
+0608|List Paragraph|
+0609|List Paragraph|3- Sequence Diagram :
+0610|List Paragraph|
+0611|List Paragraph|The Sequence Diagram illustrates the time-ordered interaction between the main components of the Sign Language Assistant System, from the moment the user initiates an action until the final response is delivered. The process begins when a registered user enters a text request into the system. The system forwards this input to the Translator component, which processes the text and matches it with the appropriate sign representation. The Translator then retrieves the corresponding sign language video from the SignVideo component. Once the video is found, it is returned to the system and displayed visually to the user. The diagram also highlights the role of the Admin, who does not participate in the direct user interaction flow but is responsible for managing and updating sign language content. This sequence diagram helps clarify the flow of control, message exchange, and responsibilities of each system component.
+0612|List Paragraph|Figure 8: Sequence diagrams 
+0613|List Paragraph|   3.3.3 Code : 
+0614|List Paragraph|This phase represents the actual construction of the system, where the designs, class diagrams, and logic are translated into a functional software product. Given the Incremental Model adopted for this project, the implementation is carried out in stages, ensuring that each module is developed and integrated progressively. | • Development Environment: This involves setting up the necessary tools, frameworks, and programming languages (e.g., Python for backend logic or Flutter/Java for the user interface) to build the assistant. | • Modular Coding: The code is written in a modular fashion to handle the specific requirements of sign language translation, such as media playback, speech recognition, and database management for sign videos/images. | • Version Control: Systematic coding practices are followed to manage the code produced in each increment, allowing for smooth transitions between "Text-to-Sign" and "Speech-to-Sign" functionalities. | 
+0615|List Paragraph|
+0616|List Paragraph|            3.3.4 Test : 
+0617|List Paragraph|
+0618|List Paragraph|Testing is a critical phase in the development lifecycle of the Sign Language Assistant, as it ensures the reliability and accuracy of the translation features. Since the project is incremental, testing is performed at the end of each increment to identify and fix issues early.
+0619|List Paragraph|The testing phase encompasses several levels:
+0620|List Paragraph|• Unit Testing: Verifying that each individual component (e.g., the speech-to-text module or the video rendering engine) functions correctly in isolation.
+0621|List Paragraph|• Integration Testing: Ensuring that different modules work together seamlessly—for instance, checking if a recognized spoken word correctly triggers the corresponding sign video.
+0622|List Paragraph|• Functional Testing: Validating that the system meets the accessibility requirements of deaf and hard-of-hearing users, ensuring that the interface is intuitive and the signs are displayed with high clarity and correct timing.
+0623|List Paragraph|• Refinement: Based on the test results, any bugs or performance bottlenecks are addressed before proceeding to the next increment of the system.
+0624|List Paragraph|
+0625|List Paragraph|3.3 Functional Requirements:
+0626|List Paragraph|
+0627|List Paragraph|Sign Language Learning System
+0628|List Paragraph|Functional requirements describe the core functionalities of the Sign Language Learning System. They define how the system behaves, how it responds to user actions, and how learning activities are managed within the system.
+0629|List Paragraph|
+0630|List Paragraph|
+0631|List Paragraph|
+0632|List Paragraph|
+0633|List Paragraph|User Requirements:
+0634|List Paragraph|
+0635|List Paragraph|The user must be able to create a personal account by providing valid registration information.
+0636|List Paragraph|
+0637|List Paragraph|The user must be able to securely log in and log out of the system at any time.
+0638|List Paragraph|
+0639|List Paragraph|The user must be able to view and update personal profile information.
+0640|List Paragraph|
+0641|List Paragraph|The user must be able to browse available sign language lessons and learning units.
+0642|List Paragraph|
+0643|List Paragraph|The user must be able to watch instructional sign language videos with visual clarity.
+0644|List Paragraph|
+0645|List Paragraph|The user must be able to interact with learning materials such as exercises and activities.
+0646|List Paragraph|
+0647|List Paragraph|The user must be able to complete quizzes to assess understanding of sign language concepts.
+0648|List Paragraph|
+0649|List Paragraph|
+0650|List Paragraph|
+0651|List Paragraph|System Requirements:
+0652|List Paragraph|
+0653|List Paragraph|The system must support user registration, authentication, and secure account management.
+0654|List Paragraph|
+0655|List Paragraph|The system must store and manage user personal data securely.
+0656|List Paragraph|
+0657|List Paragraph|The system must provide structured sign language learning content, including videos, exercises, and quizzes.
+0658|List Paragraph|
+0659|List Paragraph|The system must display instructional videos in a user-friendly and accessible interface.
+0660|List Paragraph|
+0661|List Paragraph|The system must manage lesson navigation and allow users to move between learning units smoothly.
+0662|List Paragraph|
+0663|List Paragraph|The system must evaluate quizzes and exercises and store the results.
+0664|List Paragraph|
+0665|List Paragraph|3.4 Non-Functional Requirements: 
+0666|List Paragraph|
+0667|List Paragraph|Non-functional requirements describe the quality attributes and constraints of the Sign Language Learning System. These requirements ensure that the system is not only functional but also usable, secure, reliable, and accessible for its target users, especially deaf and hard-of-hearing individuals.
+0668|List Paragraph|
+0669|List Paragraph|Usability:
+0670|List Paragraph|The system must be easy to use, intuitive, and visually clear. Navigation between lessons, videos, and quizzes should be simple and consistent to reduce user confusion and learning effort.
+0671|List Paragraph|
+0672|List Paragraph|Accessibility:
+0673|List Paragraph|The system must be designed with accessibility considerations in mind, including clear visual elements, readable text, appropriate contrast, and well-structured multimedia content suitable for users with hearing disabilities.
+0674|List Paragraph|
+0675|List Paragraph|Performance:
+0676|List Paragraph|The system should respond quickly to user actions. Pages and instructional videos must load efficiently under normal usage conditions without noticeable delays.
+0677|List Paragraph|
+0678|List Paragraph|Security:
+0679|List Paragraph|The system must ensure secure handling of user data. Authentication processes should protect user accounts, and personal information must be stored and managed securely.
+0680|List Paragraph|
+0681|List Paragraph|Reliability:
+0682|List Paragraph|The system must operate consistently and reliably, minimizing system errors, crashes, or unexpected behavior during use.
+0683|List Paragraph|
+0684|List Paragraph|Scalability:
+0685|List Paragraph|The system should be capable of handling future expansion, such as adding new lessons, users, or advanced features, without requiring major system redesign.
+0686|List Paragraph|
+0687|List Paragraph|Maintainability:
+0688|List Paragraph|The system should be developed using a modular structure and clean code practices to simplify maintenance, updates, and future improvements.
+0689|List Paragraph|
+0690|List Paragraph|3.5 Conclusion: 
+0691|List Paragraph|This chapter presented the research methodology adopted for the development of the Sign Language Assistant project. The methodology combined an applied research approach with an incremental software development model to ensure that both user needs and technical requirements were addressed effectively.
+0692|List Paragraph|The applied research methodology contributed to understanding accessibility challenges and defining appropriate system requirements, while the incremental model provided a structured and flexible development process. Through systematic analysis, design, coding, and testing phases, the first increment established a solid foundation for the system.
+0693|List Paragraph|Overall, the chosen methodology supports the development of a user-centered, accessible, and scalable sign language learning system, ensuring quality, usability, and potential for future enhancement.
+0694|List Paragraph|
+0695|List Paragraph|CHAPTER 4
+0696|List Paragraph|IMPLEMEVTATION AND EVALUATION
+0697|List Paragraph|
+0698|List Paragraph|Introduction :
+0699|Normal|In this chapter, we will explain the implementation process of the SLA system (Sign Language Application), which is designed for translating text into sign language. It presents the main application interfaces and the functionalities offered to users. The chapter also covers the system testing phases to ensure its efficiency, accuracy, and ease of use. In addition, the application was evaluated through questionnaires and user feedback in order to measure user satisfaction and determine the extent to which the system achieves its intended goal of facilitating communication with deaf and hard-of-hearing individuals.
+0700|List Paragraph|Implementation :
+0701|Normal|Implementation is the process of transforming the system’s theoretical design into a practical application that operates in a real environment. During this stage, the SLA application was developed using appropriate technologies and programming tools, where user interfaces were built and connected to databases and required services to ensure efficient system performance.
+0702|Normal|The system is based on converting text input by the user into visual signs that help deaf and hard-of-hearing individuals understand the content easily. A simple and user-friendly interface was also designed to ensure a comfortable and smooth user experience.
+0703|Normal|Our project is divided into two main parts: a wib application and an administrative dashboard.
+0704|Normal|
+0705|Normal|
+0706|Normal|
+0707|Normal|
+0708|Normal|*Splash Screen :
+0709|Normal|The splash screen is the first screen that appears when opening the application and contains the application logo. It is displayed while the application is loading its components and preparing to run.
+0710|Normal|Figure 9 : Splash Screen
+0711|Normal|*About Project Screen:
+0712|Normal|Figure  10 : About Project  Screen
+0713|Normal|*Features Screen:
+0714|Normal|Figure  11 : Features Screen
+0715|Normal|*Contact Screen:
+0716|Normal|Figure  12 : Contact Screen
+0717|Normal|
+0718|Normal|
+0719|Normal|*Account Creation Screen :
+0720|Normal|The account registration screen is one of the most important screens presented to the user, as it allows them to sign up and access the system. Users can register by entering their full name, email address, and a password that contains at least 8 characters, including both uppercase and lowercase letters, a symbol, and password confirmation. Users can also sign in using their Facebook account.
+0721|Normal|Figure  13 : Account Creation Screen
+0722|Normal|
+0723|Normal|*Login Screen :
+0724|Normal|If you already have an account, you can log in directly using your email address and password.
+0725|Normal|Figure 14 : Login Screen
+0726|Normal|
+0727|Normal|
+0728|Normal (Web)|*Home Screen :
+0729|Normal (Web)|Through the Home Screen, users can access lessons, translations, their profile, exercises, and announcements.
+0730|Normal|Figure 15 : Home Screen
+0731|Normal|
+0732|Normal|*Smart Dictionary Screen :
+0733|Normal|Figure  16 : Smart Dictionary Screen
+0734|Normal|
+0735|Normal (Web)|
+0736|Normal (Web)|
+0737|Normal (Web)|
+0738|Normal (Web)|
+0739|Normal (Web)|
+0740|Normal (Web)|
+0741|Normal (Web)|
+0742|Normal (Web)|*Instant Translation and Video Upload Screen:
+0743|Normal (Web)|Figure  17 : Instant Translation and Video Upload Screen
+0744|Normal (Web)|
+0745|Normal (Web)|
+0746|Normal (Web)|
+0747|Normal (Web)|
+0748|Normal (Web)|
+0749|Normal (Web)|*Saved Session Screen:
+0750|Normal (Web)|Figure  18 : Saved Session Screen 
+0751|Normal (Web)|
+0752|Normal (Web)|
+0753|Normal (Web)|
+0754|Normal (Web)|
+0755|Normal (Web)|
+0756|Normal (Web)|
+0757|Normal (Web)|*Profile Screen:
+0758|Normal (Web)|Figure  19 : Profile Screen
+0759|Normal (Web)|
+0760|Normal (Web)|*Training Screen:
+0761|Normal (Web)|Figure  20 : Training Screen
+0762|Normal (Web)|
+0763|Normal (Web)|
+0764|Normal (Web)|
+0765|Normal (Web)|
+0766|Normal (Web)|
+0767|Normal|
+0768|Normal|
+0769|List Paragraph|EVALUATION :
+0770|Normal|We propose a software evaluation checklist that demonstrates whether the Sign Language Application system meets the defined standards or not. Evaluation is a systematic process aimed at determining the relevance, value, and effectiveness of the system using a set of predefined criteria.
+0771|Normal|Evaluation helps measure the success of the system in achieving its main goal, which is to facilitate communication with deaf and hard-of-hearing individuals by converting text into visual sign language. It also supports decision-making and helps assess the system’s performance, usability, and effectiveness in a real environment. In addition, evaluation aims to identify the strengths and weaknesses of the system and improve it in future versions.
+0772|Normal|1. Expert Evaluation
+0773|Normal|Expert evaluation is a process in which specialists in design and software development assess the Sign Language Application interface using heuristic principles in order to identify issues and improve the user experience. Experts independently review the application and highlight usability, design, and interaction problems.
+0774|Normal|After completing the application, it was presented to a group of experts and specialists, who expressed satisfaction with the idea, effectiveness, and ease of use of the application. They also confirmed that it significantly helps improve communication with deaf and hard-of-hearing individuals.
+0775|Normal|2. User Evaluation
+0776|Normal|User evaluation is a process in which the system is tested by real users to ensure its efficiency and usability from their perspective. This evaluation aims to ensure that the application effectively meets users’ needs and operates smoothly in daily use.
+0777|Normal|*Technology Acceptance Model (TAM)
+0778|Normal|The Technology Acceptance Model (TAM) is one of the most important models that explains how users accept and use modern technologies. It is based on the relationship between perceived usefulness, perceived ease of use, and user satisfaction, where users prefer systems that provide greater usefulness and ease of use.
+0779|Normal|*Perceived Usefulness (PU)
+0780|Normal|It refers to the degree to which a user believes that using the Sign Language Application will improve communication with deaf and hard-of-hearing individuals and speed up content understanding.
+0781|Normal|*Perceived Ease of Use
+0782|Normal|It refers to the extent to which the user feels that the Sign Language Application is easy to use and does not require significant effort during interaction.
+0783|Normal|
+0784|Normal|*User Satisfaction
+0785|Normal|It refers to the level of comfort and acceptance the user feels while using the application as an effective communication tool.
+0786|Normal|*Usability Attributes
+0787|Normal|These include a set of characteristics used to evaluate the application, such as learnability, efficiency, memorability, error reduction during use, and overall user satisfaction.
+0788|Normal|
+0789|Normal|
+0790|Normal|
+0791|Normal|
+0792|Normal|
+0793|Normal|
+0794|Normal|
+0795|Normal|First/Questions related to Perceived usefulness section
+0796|Normal|Table 2 Questions related to Perceived usefulness section
+0797|Normal|
+0798|List Paragraph|
+0799|List Paragraph|
+0800|List Paragraph|
+0801|List Paragraph|
+0802|List Paragraph|
+0803|List Paragraph|
+0804|List Paragraph|
+0805|List Paragraph|
+0806|List Paragraph|
+0807|List Paragraph|Second / Questions related to perceived ease of use section
+0808|List Paragraph|Table 3 Questions related to perceived ease of use section
+0809|List Paragraph|
+0810|List Paragraph|
+0811|List Paragraph|
+0812|List Paragraph|
+0813|List Paragraph|
+0814|List Paragraph|
+0815|List Paragraph|
+0816|List Paragraph|
+0817|List Paragraph|
+0818|Normal|
+0819|List Paragraph|
+0820|List Paragraph|Third / Questions related to the future use section
+0821|List Paragraph|Table 4 Questions related to the future use section
+0822|List Paragraph|
+0823|List Paragraph|
+0824|List Paragraph|
+0825|List Paragraph|Tables show the results of the above evaluation checklist. Based on the analysis of questions in all aspects of program development, in order to achieve the best evaluation results that will help in building a program, the people who were involved in this checklist are the students and a number of colleagues and friends from the university; furthermore, each answer was analyzed in great detail, and most of them were almost the same as each other and very close to our expectations, which implies a positive experience from the participants about the evaluation process.
+0826|Normal|
+0827|List Paragraph|Conclusion :
+0828|Normal|This chapter begins with a brief description of the design and implementation plan of the Sign Language Application system, which was developed to facilitate the translation of text into visual signs that help deaf and hard-of-hearing individuals understand content easily. The chapter also presents the main user interfaces of the application, as well as the system implementation process and its integration with different components to ensure efficient performance.
+0829|Normal|It also includes an explanation of the system testing process to verify its accuracy and ease of use, in addition to its evaluation through user and expert feedback to measure its effectiveness in achieving the main objective of the project, which is improving communication between users and deaf and hard-of-hearing individuals.
+0830|List Paragraph|
+0831|List Paragraph|CHAPTER 5
+0832|List Paragraph|CONCLUSION AND FUTURE WORK
+0833|List Paragraph|
+0834|List Paragraph|Introduction : 
+0835|Normal|In this chapter, we summarize the achievements of the Sign Language Translation System presented in the previous chapters. The chapter also discusses possible future improvements and enhancements that can be implemented in upcoming versions of the application. User feedback and evaluation results will play an important role in improving the system, identifying weaknesses, and adding new features that provide a better experience for deaf and hard-of-hearing users.
+0836|List Paragraph|Future work : 
+0837|Normal|• Adding support for multiple sign languages, including American Sign Language (ASL) and other regional sign languages.
+0838|Normal|• Integrating speech-to-sign translation to convert spoken language directly into sign language animations.
+0839|Normal|• Improving the artificial intelligence model to increase translation accuracy and recognition performance.
+0840|Normal|• Developing a real-time camera-based sign language recognition feature.
+0841|Normal|• Expanding the application to support both Android and iOS platforms.
+0842|Normal|• Adding educational modules to help users learn sign language interactively.
+0843|Normal|
+0844|Normal|5.3 Conclusion :
+0845|Normal|    In conclusion, the Sign Language Translation System          has been successfully developed and implemented. The application provides an effective solution for translating written text into sign language, helping to improve communication between deaf individuals and the wider community. The integration of artificial intelligence techniques has enhanced the system's functionality and usability. The project demonstrates the potential of technology in supporting accessibility and inclusion, and it provides a strong foundation for future development and expansion.
+0846|List Paragraph|
+0847|List Paragraph|
+0848|List Paragraph|
+0849|List Paragraph|
+0850|List Paragraph|
+0851|List Paragraph|
+0852|List Paragraph|
+0853|List Paragraph|REFERENCES
+0854|List Paragraph|
+0855|List Paragraph|Artificial intelligence. (2020, December 24). Retrieved December 26, 2020, from wikipedia: https://en.wikipedia.org/wiki/Artificial_intelligence
+0856|List Paragraph|  | Bounegru, L. &. (2011, May 20). Retrieved from https://www.usability.gov/what-and-why/usability-evaluation.html
+0857|List Paragraph|  | "Express - Node.js web application framework." (n.d.). Retrieved from https://expressjs.com/
+0858|List Paragraph|  |  | "Getting Started - Express - Node.js web application framework." (n.d.). Retrieved from https://expressjs.com/en/starter/installing.html
+0859|List Paragraph|  | Hand Talk. (n.d.). Retrieved from https://www.handtalk.me/en/
+0860|List Paragraph|  | Lingvano. (n.d.). Retrieved from https://www.lingvano.com/asl/
+0861|List Paragraph|  | MongoDB. (n.d.). MongoDB documentation. Retrieved from https://www.mongodb.com/docs/
+0862|List Paragraph|  | Point, J.T. (2017, May 22). Incremental model. Retrieved from https://www.javatpoint.com/software-engineering-incremental-model
+0863|List Paragraph|  | "Pros and Cons of React." (n.d.). Retrieved from https://www.codementor.io/react/pros-cons-react-js
+0864|List Paragraph|  | QRA. (n.d.). Retrieved from https://qracorp.com/functional-vs-non-functional-requirements/
+0865|List Paragraph|  |  | React Documentation. (n.d.). Retrieved from https://react.dev/
+0866|List Paragraph|  | SignSchool. (n.d.). Retrieved from https://www.signschool.com/
+0867|List Paragraph|  | Tailwind CSS. (n.d.). Rapidly build modern websites without ever leaving your HTML. Retrieved from https://tailwindcss.com/docs 
+0868|List Paragraph| | Tutorialspoint. (2021, January 1). ReactJS - Introduction. Retrieved from https://www.tutorialspoint.com/reactjs/reactjs_introduction.htm
+0869|List Paragraph|  | Usability. (n.d.). Retrieved December 14, 2022, from wikipedia: https://en.wikipedia.org/wiki/Usability
+0870|List Paragraph|  | VL2 Storybook. (n.d.). Retrieved from https://vl2storybookapps.com/
+0871|List Paragraph|
+0872|List Paragraph|
+0873|List Paragraph|
+0874|List Paragraph|
+0875|List Paragraph|
+0876|List Paragraph|
+0877|List Paragraph|
+0878|List Paragraph|
+0879|List Paragraph|
+0880|List Paragraph|
+0881|List Paragraph|
+0882|List Paragraph|
+0883|List Paragraph|
+0884|List Paragraph|
+0885|List Paragraph|
+0886|List Paragraph|
+0887|List Paragraph|
+0888|List Paragraph|
+0889|List Paragraph|
+0890|List Paragraph|
+0891|List Paragraph|
+0892|List Paragraph|
+0893|List Paragraph|Appendix A : Questionnaire
+0894|List Paragraph|إستبانة
+0895|List Paragraph|النظام المراد تقييمه 
+0896|List Paragraph|Sign Language Assistant (SLA)
+0897|List Paragraph|الهدف: 
+0898|List Paragraph|الحصول على وجهة نظرك حول نظام لغة الإشارة 
+0899|List Paragraph| 
+0900|List Paragraph|مقدمة: 
+0901|List Paragraph|يتكون هذا الإستبيان من قسمين: 
+0902|List Paragraph| * معلومات عامة.
+0903|List Paragraph| * تقييم النموذج الأولي لنظام لغة الإشارة.
+0904|List Paragraph| 
+0905|List Paragraph| الرجاء الإجابة على جميع الأسئلة من كل جزء  
+0906|Normal|) معلومات عامة 1
+0907|List Paragraph| هذا المقطع هو حول معلومات الخلفية الخاصة بك. يرجى ملء الفراغات ووضع عالمة [√]
+0908|List Paragraph|عند الإقتظاء. 
+0909|List Paragraph|: الجنس .1
+0910|List Paragraph|[ ] ذكر
+0911|List Paragraph|                                                                                         [ ] أنثى 
+0912|List Paragraph|
+0913|List Paragraph| العمر: ______________ سنوات 
+0914|Normal|الدرجة العلمية 
+0915|List Paragraph|[    ]الثانوية    [    ] دبلوم    [    ] بكالوريس    [    ] ماجستير    [     ] دكتوراة 
+0916|List Paragraph|
+0917|List Paragraph| الخبرة في استخدام تطبيقات الهاتف المحمول الخاصة بك ______________ سنة 
+0918|List Paragraph|
+0919|List Paragraph|(2
+0920|List Paragraph|)SLA( تقييم النموذج الأولي لنظام لغة الإشارة 
+0921|List Paragraph| الغرض من هذا المقطع هو الحصول على وجهة نظرك حول النموذج الأولى لنظام لغة الإشارة 
+0922|List Paragraph|(SLA)
+0923|List Paragraph| يرجى التحقق من الإجابة على الأسئلة التالية أو تظليلها 
+0924|List Paragraph|  أرفض بشدة=1
+0925|List Paragraph| لا اوافق=2 
+0926|List Paragraph|=محايد                  3
+0927|List Paragraph|موافق=4 
+0928|List Paragraph|اوافق بشدة=5
+0929|List Paragraph|
+0930|List Paragraph|
+0931|List Paragraph|
+0932|List Paragraph|
+0933|List Paragraph|
+0934|List Paragraph|شكراً لتعاونكم وجهودكم
+0935|List Paragraph|
+0936|List Paragraph|
+0937|List Paragraph|
+0938|List Paragraph|
+0939|List Paragraph|
+0940|List Paragraph|
+0941|List Paragraph|
+0942|List Paragraph|

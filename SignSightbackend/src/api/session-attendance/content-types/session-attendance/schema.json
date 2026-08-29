@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "session_attendances",
+  "info": {
+    "singularName": "session-attendance",
+    "pluralName": "session-attendances",
+    "displayName": "Session Attendance"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "liveClass": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::live-class.live-class"
+    },
+    "student": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "joinedAt": {
+      "type": "datetime"
+    }
+  }
+}

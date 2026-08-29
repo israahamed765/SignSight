@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "signs",
+  "info": {
+    "singularName": "sign",
+    "pluralName": "signs",
+    "displayName": "Sign"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Label": {
+      "type": "string"
+    },
+    "Category": {
+      "type": "enumeration",
+      "enum": [
+        "حروف",
+        "كلمات",
+        "ارقام"
+      ]
+    },
+    "Media": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

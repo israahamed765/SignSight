@@ -1,0 +1,265 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* تعريف وضع الليل ليعمل مع كلاس .dark على عنصر html */
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  /* خلفيات فاتحة — نفس روح navy/cyan لكن بدرجة مريحة للعين */
+  --background: oklch(0.985 0.008 250);
+  --foreground: oklch(0.22 0.045 250);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.045 250);
+
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.045 250);
+
+  /* نفس ألوان الأزرار والـ accent من الوضع الداكن */
+  --primary: oklch(0.78 0.14 195);
+  --primary-foreground: oklch(0.16 0.04 250);
+
+  --secondary: oklch(0.94 0.028 195);
+  --secondary-foreground: oklch(0.38 0.10 195);
+
+  --muted: oklch(0.955 0.012 250);
+  --muted-foreground: oklch(0.48 0.04 250);
+
+  --accent: oklch(0.92 0.045 195);
+  --accent-foreground: oklch(0.42 0.12 195);
+
+  --destructive: oklch(0.55 0.2 25);
+  --destructive-foreground: oklch(1 0 0);
+
+  --border: oklch(0.90 0.025 200);
+  --input: oklch(0.97 0.012 250);
+  --ring: oklch(0.78 0.14 195 / 35%);
+
+  --radius: 1.25rem;
+}
+
+.dark {
+  /* خلفية navy عميقة — أقل قتامة من الأسود مع توهج cyan/teal */
+  --background: oklch(0.19 0.045 250);
+  --foreground: oklch(0.98 0.005 250);
+
+  --card: oklch(0.26 0.058 248);
+  --card-foreground: oklch(0.98 0.005 250);
+
+  --popover: oklch(0.26 0.058 248);
+  --popover-foreground: oklch(0.98 0.005 250);
+
+  /* لون accent رئيسي: cyan/teal مضيء مثل المرجع */
+  --primary: oklch(0.78 0.14 195);
+  --primary-foreground: oklch(0.16 0.04 250);
+
+  --secondary: oklch(0.30 0.055 248);
+  --secondary-foreground: oklch(0.88 0.06 195);
+
+  --muted: oklch(0.32 0.05 248);
+  --muted-foreground: oklch(0.74 0.04 250);
+
+  --accent: oklch(0.33 0.075 195);
+  --accent-foreground: oklch(0.84 0.10 195);
+
+  --destructive: oklch(0.62 0.2 25);
+  --destructive-foreground: oklch(0.98 0 0);
+
+  --border: oklch(0.38 0.075 200);
+  --input: oklch(0.22 0.05 250);
+  --ring: oklch(0.78 0.14 195 / 45%);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50 transition-colors duration-200;
+  }
+  body {
+    @apply bg-background text-foreground antialiased font-sans;
+    background-color: var(--background);
+    background-image:
+      radial-gradient(ellipse 90% 55% at 50% -15%, oklch(0.78 0.14 195 / 7%), transparent 55%),
+      radial-gradient(ellipse 55% 45% at 85% 70%, oklch(0.72 0.10 250 / 5%), transparent 50%),
+      radial-gradient(ellipse 45% 35% at 10% 80%, oklch(0.78 0.12 195 / 4%), transparent 45%);
+    background-attachment: fixed;
+  }
+
+  .dark body {
+    background-color: var(--background);
+    background-image:
+      radial-gradient(ellipse 90% 55% at 50% -15%, oklch(0.42 0.12 195 / 18%), transparent 55%),
+      radial-gradient(ellipse 55% 45% at 85% 70%, oklch(0.38 0.10 250 / 12%), transparent 50%),
+      radial-gradient(ellipse 45% 35% at 10% 80%, oklch(0.55 0.12 55 / 8%), transparent 45%);
+    background-attachment: fixed;
+  }
+
+  input,
+  textarea,
+  select {
+    @apply bg-input text-foreground border-border focus:border-primary focus:ring-1 focus:ring-primary/30 outline-none;
+  }
+}
+
+.dark img {
+  filter: brightness(0.95) contrast(1.05);
+}
+
+.alphabet-grid::-webkit-scrollbar {
+  height: 4px;
+}
+.alphabet-grid::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 10px;
+}
+video::-webkit-media-controls-volume-control {
+  display: none !important;
+}
+
+/* لإخفاء زر كتم الصوت (Mute) */
+video::-webkit-media-controls-mute-button {
+  display: none !important;
+}
+html, body {
+  overflow-x: hidden !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  position: relative;
+}
+
+/* لمنع العناصر المطلقة (Absolute/Fixed) من تمديد عرض الشاشة عصبياً */
+* {
+  box-sizing: border-box;
+}
+
+/* لا تتجاوز عرض الشاشة — بدون !important حتى تسمح البوابات بتضييق المحتوى */
+footer,
+main {
+  overflow-x: hidden;
+}
+
+/* إعدادات سهولة الوصول — حجم الخط */
+html.font-size-small {
+  font-size: 14px;
+}
+html.font-size-medium {
+  font-size: 16px;
+}
+html.font-size-large {
+  font-size: 18px;
+}
+html.font-size-xlarge {
+  font-size: 22px;
+}
+
+/* وضع التباين العالي */
+html.high-contrast {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.05 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.05 0 0);
+  --primary: oklch(0.65 0.14 195);
+  --primary-foreground: oklch(0.12 0.04 250);
+  --secondary: oklch(0.95 0 0);
+  --secondary-foreground: oklch(0.05 0 0);
+  --muted: oklch(0.92 0 0);
+  --muted-foreground: oklch(0.2 0 0);
+  --accent: oklch(0.9 0.05 195);
+  --accent-foreground: oklch(0.1 0 0);
+  --border: oklch(0.1 0 0);
+  --input: oklch(1 0 0);
+  --ring: oklch(0.65 0.14 195);
+}
+
+html.high-contrast.dark {
+  --background: oklch(0.14 0.04 250);
+  --foreground: oklch(1 0 0);
+  --card: oklch(0.18 0.045 250);
+  --card-foreground: oklch(1 0 0);
+  --primary: oklch(0.82 0.14 195);
+  --primary-foreground: oklch(0.14 0.04 250);
+  --secondary: oklch(0.22 0.05 250);
+  --secondary-foreground: oklch(1 0 0);
+  --muted: oklch(0.24 0.04 250);
+  --muted-foreground: oklch(0.92 0 0);
+  --accent: oklch(0.28 0.07 195);
+  --accent-foreground: oklch(1 0 0);
+  --border: oklch(0.78 0.12 195);
+  --input: oklch(0.18 0.04 250);
+  --ring: oklch(0.82 0.14 195);
+}
+
+html.high-contrast * {
+  border-color: var(--border) !important;
+}
+
+/* لوحة الأستاذ — عرض ثابت للقائمة والمحتوى */
+.teacher-shell-header {
+  width: 100%;
+  max-width: 850px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.teacher-shell-content {
+  width: 100%;
+  max-width: 690px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  padding-block: 1.5rem;
+}
+
+/* بوابة الطالب — نفس عرض القائمة والمحتوى */
+.student-shell-header,
+.student-shell-content {
+  width: 100%;
+  max-width: 1150px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  box-sizing: border-box;
+}
+
+.student-shell-content {
+  padding-block: 1.5rem 6rem;
+}
+
+@media (min-width: 640px) {
+  .teacher-shell-header,
+  .teacher-shell-content,
+  .student-shell-header,
+  .student-shell-content {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .student-shell-content {
+    padding-block: 2rem 6rem;
+  }
+}
